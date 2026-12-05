@@ -12,7 +12,7 @@ Tools that I like to use:
 
 - next.js, fastapi, fastmcp
 - better-auth
-- kamal, cloudflare, ~~vercel~~
+- baremetal, kamal, cloudflare, ~~vercel~~
 - opencode, augment code, zed
 - langchain, langgraph
 
